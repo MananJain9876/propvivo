@@ -1,0 +1,9 @@
+Flask==3.0.3
+Flask-SocketIO==5.3.0
+eventlet==0.36.1 
+pymongo==4.7.2
+spacy==3.7.4
+ctparse==0.3.6
+aiosmtplib==2.0.0
+python-dateutil==2.9.0
+dnspython==2.6.0
